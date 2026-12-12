@@ -1,0 +1,12 @@
+[submodule "MTGCardLocatorAdmin"]
+	path = MTGCardLocatorAdmin
+	url = https://github.com/rochotoon/urzasvault_admin.git
+	branch = master
+[submodule "MTGCardLocatorPublic"]
+	path = MTGCardLocatorPublic
+	url = https://github.com/rochotoon/urzasvault_public.git
+	branch = master
+[submodule "packages/shared"]
+	path = packages/shared
+	url = https://github.com/rochotoon/urzasvault_shared.git
+	branch = master
